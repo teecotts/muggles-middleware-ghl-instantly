@@ -31,3 +31,5 @@ app.listen(PORT, () => {
     logger.info(`Muggles Middleware listening on port ${PORT}`);
     logger.info(`SYNC_MODE: ${process.env.SYNC_MODE || 'log_only'}`);
 });
+
+module.exports = app;
